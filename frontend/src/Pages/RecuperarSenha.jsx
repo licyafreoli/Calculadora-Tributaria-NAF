@@ -1,9 +1,11 @@
 import { useState, useEffect } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, Link } from "react-router-dom";
+import SeletorTema from "../components/SeletorTema";
 
 export default function RecuperarSenha() {
   const [email, setEmail] = useState("");
   const [error, setError] = useState("");
+  const [statusMessage, setStatusMessage] = useState({ text: "", type: "" });
   const [isVisible, setIsVisible] = useState(false);
   const navigate = useNavigate();
 
@@ -28,39 +30,44 @@ export default function RecuperarSenha() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
+    setStatusMessage({ text: "", type: "" });
 
     if (!validateForm()) {
       return;
     }
 
     setError("");
-    console.log("Recuperação solicitada para:", email);
-    alert("Se este email estiver cadastrado, enviaremos instruções de recuperação em instantes.");
-    navigate("/");
+    // Simulando o sucesso do envio
+    setStatusMessage({ text: "Se este email estiver cadastrado, enviaremos instruções de recuperação. Redirecionando...", type: "success" });
+    
+    setTimeout(() => {
+      navigate("/login");
+    }, 3500);
   };
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen bg-naf-light p-4">
+    <div className="relative flex flex-col items-center justify-center min-h-screen bg-naf-page px-4 py-20">
+      <div className="absolute right-4 top-4"><SeletorTema /></div>
       <h1
-        className={`text-3xl font-bold text-center mb-6 text-naf-blue transition-all duration-[700ms] ease-out delay-[100ms]
+        className={`text-3xl font-bold text-center mb-6 text-naf-ink entrada-naf delay-100
           ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 -translate-y-10"}`}
       >
         CALCULADORA DE IMPOSTO DE RENDA
       </h1>
 
       <div
-        className={`w-full max-w-sm p-8 bg-white rounded-2xl shadow-xl border border-naf-gray/30 transition-all duration-[700ms] ease-out
+        className={`w-full max-w-sm p-6 sm:p-8 bg-naf-card rounded-2xl shadow-xl border border-naf-gray/30 entrada-naf
           ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}
       >
         <h2
-          className={`text-2xl font-bold text-center mb-2 text-naf-blue transition-all duration-[700ms] ease-out delay-[200ms]
+          className={`text-2xl font-bold text-center mb-2 text-naf-ink entrada-naf delay-200
             ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-5"}`}
         >
           Recuperar Senha
         </h2>
 
         <p
-          className={`text-center text-sm text-naf-gray mb-6 transition-all duration-[700ms] ease-out delay-[300ms]
+          className={`text-center text-sm text-naf-copy mb-6 entrada-naf delay-300
             ${isVisible ? "opacity-100" : "opacity-0"}`}
         >
           Informe seu email e enviaremos as instruções para redefinir sua senha de acesso.
@@ -68,13 +75,14 @@ export default function RecuperarSenha() {
 
         <form onSubmit={handleSubmit} className="space-y-5" noValidate>
           <div
-            className={`transition-all duration-[700ms] ease-out delay-[400ms]
+            className={`entrada-naf delay-400
               ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-5"}`}
           >
-            <label className="block mb-2 text-sm font-medium text-naf-blue">
+            <label htmlFor="email" className="block mb-2 text-sm font-medium text-naf-ink">
               Email Cadastrado
             </label>
             <input
+              id="email"
               type="email"
               placeholder="Digite seu email"
               value={email}
@@ -82,18 +90,28 @@ export default function RecuperarSenha() {
                 setEmail(e.target.value);
                 if (error) setError("");
               }}
-              className="w-full px-4 py-2 border border-naf-gray rounded-xl focus:ring-2 focus:ring-naf-red focus:border-transparent outline-none transition delay-[80ms] duration-[400ms] ease-in-out hover:shadow-sm"
+              className="w-full px-4 py-2 border border-naf-field rounded-xl focus:ring-2 focus:ring-naf-accent focus:border-transparent outline-none transition delay-75 duration-300 ease-in-out hover:shadow-sm"
             />
-            {error && <p className="mt-1 text-sm text-naf-red font-medium">{error}</p>}
+            <div aria-live="polite" className="h-4">
+              {error && <p className="mt-1 text-sm text-naf-accent font-medium">{error}</p>}
+            </div>
+          </div>
+
+          <div aria-live="assertive">
+            {statusMessage.text && (
+              <p className="text-sm text-center font-bold text-naf-pj mb-2">
+                {statusMessage.text}
+              </p>
+            )}
           </div>
 
           <div
-            className={`transition-all duration-[700ms] ease-out delay-[500ms]
+            className={`entrada-naf delay-500
               ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-5"}`}
           >
             <button
               type="submit"
-              className="w-full bg-naf-blue text-white font-bold py-3 rounded-xl hover:bg-[#0c1825] transition duration-[250ms] ease-in-out hover:scale-105 shadow-md cursor-pointer"
+              className="w-full bg-naf-action text-white font-bold py-3 rounded-xl hover:bg-naf-action-hover focus:outline-none focus:ring-2 focus:ring-naf-accent focus:ring-offset-2 transition duration-300 ease-in-out hover:scale-105 shadow-md cursor-pointer"
             >
               Enviar Instruções
             </button>
@@ -101,16 +119,13 @@ export default function RecuperarSenha() {
         </form>
 
         <p
-          className={`text-center text-sm text-naf-gray mt-6 transition-all duration-[700ms] ease-out delay-[600ms]
+          className={`text-center text-sm text-naf-copy mt-6 entrada-naf delay-600
             ${isVisible ? "opacity-100" : "opacity-0"}`}
         >
           Lembrou sua senha?{" "}
-          <button
-            onClick={() => navigate("/login")}
-            className="text-naf-red hover:underline font-bold bg-transparent border-none p-0 cursor-pointer"
-          >
+          <Link to="/login" className="text-naf-accent hover:underline font-bold focus:outline-none focus:ring-2 focus:ring-naf-accent focus:ring-offset-2 rounded">
             Faça login
-          </button>
+          </Link>
         </p>
       </div>
     </div>
