@@ -111,3 +111,36 @@
     @apply outline-white;
   }
 }
+
+/* Identidade gráfica NP3: gradientes azuis, formas decorativas e profundidade */
+@layer base {
+  body {
+    background-image:
+      radial-gradient(60rem 30rem at 110% -10%, rgb(56 189 248 / .35), transparent 60%),
+      radial-gradient(50rem 26rem at -10% 20%, rgb(37 99 235 / .22), transparent 60%),
+      linear-gradient(160deg, var(--color-naf-page), var(--color-naf-tint) 55%, var(--color-naf-page));
+    background-attachment: fixed;
+  }
+  :root[data-tema="escuro"] body {
+    background-image:
+      radial-gradient(60rem 30rem at 110% -10%, rgb(14 165 233 / .28), transparent 60%),
+      radial-gradient(50rem 26rem at -10% 20%, rgb(29 78 216 / .30), transparent 60%),
+      linear-gradient(160deg, #0b1420, #10233a 55%, #0b1420);
+  }
+  h1, h2 {
+    letter-spacing: -0.02em;
+  }
+  main section, main article, main form {
+    box-shadow: 0 18px 45px -18px rgb(10 61 110 / .35), 0 4px 14px -6px rgb(10 61 110 / .18);
+  }
+  button, a {
+    transition: transform .18s ease, box-shadow .18s ease, background-color .18s ease;
+  }
+  button:hover, a:hover {
+    transform: translateY(-1px);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    button, a { transition: none; }
+    button:hover, a:hover { transform: none; }
+  }
+}
