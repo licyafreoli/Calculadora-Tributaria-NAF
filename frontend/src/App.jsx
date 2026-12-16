@@ -18,7 +18,7 @@ import Sobre from "./Pages/Sobre";
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <Routes>
         {/* Rotas Públicas */}
         <Route path="/" element={<Landing />} />
