@@ -1,13 +1,14 @@
 # 🧮 Calculadora Tributária NAF - Comparativo PF vs PJ (2026)
 
-Projeto completo desenvolvido por **Licya Oliveira** (Universidade Christus, Desenvolvimento de Aplicações com Frameworks Web, 2026.2), com interface em tema azul claro/escuro. Repositório: https://github.com/licyafreoli/Calculadora-Tributaria-NAF — especificação técnica em [`docs/ESPECIFICACAO-TECNICA-NAF.pdf`](docs/ESPECIFICACAO-TECNICA-NAF.pdf).
+Projeto completo desenvolvido por **Licya Oliveira** (Universidade Christus, Desenvolvimento de Aplicações com Frameworks Web, 2026.2), com interface em tema azul claro/escuro. Repositório: https://github.com/licyafreoli/Calculadora-Tributaria-NAF — especificação técnica em [Google Docs (visualização)](https://docs.google.com/document/d/1oBG7grgduXW4-fmKEVaDePQGoh-cGB54Ng90QnQ_V20/edit?usp=drivesdk).
 
 Este projeto consiste em uma aplicação web full-stack desenvolvida para o **Núcleo de Apoio Contábil e Fiscal (NAF)**. O objetivo é automatizar a simulação e análise de vantagem tributária para prestadores de serviços autônomos (**Psicologia, Arquitetura e Advocacia**), comparando os cenários de atuação como Pessoa Física (IRPF/Livro Caixa) e Pessoa Jurídica (Simples Nacional/Fator R) com base nas regras fiscais do ano-calendário **2026**.
 
 
 ## 🔗 Links da entrega (NP3)
-- 📄 [Especificação Técnica — Licya Oliveira (NP3)](https://docs.google.com/document/d/1oBG7grgduXW4-fmKEVaDePQGoh-cGB54Ng90QnQ_V20/edit?usp=drivesdk)
-- 🎨 [Apresentação NP3 (Canva)](https://canva.link/hv16f6aoxd4rtcc)
+- 📄 [Especificação Técnica — Licya Oliveira (NP3) — visualização](https://docs.google.com/document/d/1oBG7grgduXW4-fmKEVaDePQGoh-cGB54Ng90QnQ_V20/edit?usp=drivesdk)
+- 🎨 [Apresentação NP3 (Canva) — visualização](https://canva.link/hv16f6aoxd4rtcc)
+- 🌐 [Site no GitHub Pages](https://licyafreoli.github.io/Calculadora-Tributaria-NAF/)
 - 🐙 [Repositório no GitHub](https://github.com/licyafreoli/Calculadora-Tributaria-NAF)
 
 ## 🏗️ Estrutura do Projeto
