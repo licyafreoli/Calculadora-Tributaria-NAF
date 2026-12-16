@@ -17,13 +17,13 @@ export default function Landing() {
       <Navbar />
 
       <main className="grow">
-        <section className="w-full py-20 px-6 text-center bg-linear-to-b from-naf-card to-naf-subtle text-naf-ink">
-          <div className="max-w-4xl mx-auto">
+        <section className="relative overflow-hidden w-full py-24 px-6 text-center bg-linear-to-br from-[#082f49] via-[#0a3d6e] to-[#0284c7] text-white">
+          <div aria-hidden className="absolute -top-32 -right-24 size-96 rounded-full bg-sky-300/25 blur-3xl" /><div aria-hidden className="absolute -bottom-40 -left-24 size-96 rounded-full bg-blue-400/25 blur-3xl" /><div className="relative max-w-4xl mx-auto">
             <h1 className="text-4xl md:text-5xl font-extrabold mb-6 leading-tight">
               Pare de perder dinheiro para o Leão. <br />
-              <span className="text-naf-accent">Simule seus impostos em segundos.</span>
+              <span className="text-sky-300">Simule seus impostos em segundos.</span>
             </h1>
-            <p className="text-lg md:text-xl text-naf-copy mb-10 max-w-2xl mx-auto font-medium">
+            <p className="text-lg md:text-xl text-sky-100 mb-10 max-w-2xl mx-auto font-medium">
               Nossa calculadora inteligente ajuda profissionais autônomos a compararem os encargos entre Pessoa Física e Pessoa Jurídica para tomar a melhor decisão financeira.
             </p>
             <div className="flex flex-col sm:flex-row justify-center gap-4">
@@ -49,7 +49,7 @@ export default function Landing() {
         <section id="faq-section" className="w-full py-20 px-6 bg-naf-page">
           <div className="max-w-3xl mx-auto">
             <h2 className="text-3xl font-bold text-center text-naf-ink mb-2">Dúvidas Frequentes (FAQ)</h2>
-            <p className="text-center text-naf-copy mb-10 font-medium">Entenda como a nossa ferramenta pode ajudar na sua rotina</p>
+            <p className="text-center text-sky-100 mb-10 font-medium">Entenda como a nossa ferramenta pode ajudar na sua rotina</p>
 
             <ListaFaq perguntas={resumoFaq} />
             <div className="mt-8 text-center">
