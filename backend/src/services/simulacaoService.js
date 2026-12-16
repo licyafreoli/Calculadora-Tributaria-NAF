@@ -1,3 +1,8 @@
+/**
+ * Orquestra a simulação: valida a entrada e calcula no servidor.
+ * Renda deve ser > 0 e até o limite do ano; custos >= 0;
+ * profissão precisa existir no catálogo. Persiste via criar().
+ */
 const prisma = require('../config/prisma');
 const { consultar, ConsultaError } = require('./parametroService');
 const { calcularTributos, gerarPontoEquilibrio } = require('./tributacao');

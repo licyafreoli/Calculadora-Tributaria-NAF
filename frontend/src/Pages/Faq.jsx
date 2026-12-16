@@ -1,3 +1,7 @@
+/**
+ * Página de perguntas frequentes agrupadas por assunto.
+ * Renderiza os grupos de data/faq.js com navegação por âncoras.
+ */
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import Navbar from "../components/Navbar";

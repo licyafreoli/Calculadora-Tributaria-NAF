@@ -1,3 +1,7 @@
+/**
+ * Lista expansível de perguntas frequentes (details/summary).
+ * Props: perguntas [{ id, pergunta, resposta, fonte? }].
+ */
 export default function ListaFaq({ perguntas }) {
   return (
     <div className="space-y-3">

@@ -1,3 +1,8 @@
+/**
+ * Raiz da aplicação: define as rotas do React Router.
+ * Públicas: landing, FAQ, sobre, login, cadastro e recuperar senha.
+ * Área logada: painel, cálculos PF/PJ, comparativo e histórico.
+ */
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Landing from "./Pages/Landing";
 import Login from "./Pages/Login";

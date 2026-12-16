@@ -1,3 +1,7 @@
+/**
+ * Página de recuperação de senha por e-mail.
+ * Coleta o e-mail e orienta o usuário sobre a redefinição.
+ */
 import { useState, useEffect } from "react";
 import { useNavigate, Link } from "react-router-dom";
 import SeletorTema from "../components/SeletorTema";

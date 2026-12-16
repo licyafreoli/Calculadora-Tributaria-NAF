@@ -1,3 +1,7 @@
+/**
+ * Rotas legadas de cálculo montadas em /calculos (autenticadas).
+ * POST / cria a simulação e GET /historico lista as do usuário.
+ */
 const express = require('express');
 const router = express.Router();
 const calculoController = require('../controllers/calculoController');

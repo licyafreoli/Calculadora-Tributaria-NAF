@@ -1,3 +1,7 @@
+/**
+ * Barra de navegação principal (tema azul, responsiva).
+ * Mostra links conforme a sessão e o seletor de tema.
+ */
 import { useRef, useState } from "react";
 import { Link, NavLink, useNavigate } from "react-router-dom";
 import SeletorTema from "./SeletorTema";

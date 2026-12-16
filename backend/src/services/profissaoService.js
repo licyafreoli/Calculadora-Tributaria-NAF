@@ -1,3 +1,7 @@
+/**
+ * Catálogo de profissões ativas ordenado para a interface.
+ * Expõe código, nome, uso de Fator R, comparativo e anexo.
+ */
 const prisma = require('../config/prisma');
 
 function listar() {

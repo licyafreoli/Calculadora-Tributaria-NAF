@@ -1,3 +1,8 @@
+/**
+ * Página do cálculo como Pessoa Física (autônomo).
+ * Coleta profissão, renda e despesas dedutíveis, envia à API e
+ * exibe tributos, memória de cálculo e envio por e-mail.
+ */
 import CondicoesSimulacao from '../components/CondicoesSimulacao';
 import MemoriaCompleta from '../components/MemoriaCompleta';
 import { useState, useEffect } from "react";

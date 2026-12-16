@@ -1,3 +1,8 @@
+/**
+ * Página do cálculo como Pessoa Jurídica (Simples Nacional).
+ * Coleta faturamento, folha/pró-labore e condições do Fator R;
+ * exibe o resultado detalhado retornado pela API.
+ */
 import CondicoesSimulacao from '../components/CondicoesSimulacao';
 import MemoriaCompleta from '../components/MemoriaCompleta';
 import { useState, useEffect, useMemo } from "react";

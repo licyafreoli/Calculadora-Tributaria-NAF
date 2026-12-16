@@ -1,3 +1,8 @@
+/**
+ * Especificação OpenAPI 3.0.3 da API (servida em /openapi.json e /docs).
+ * Descreve rotas, autenticação JWT, respostas e erros de cada
+ * operação, reutilizando os schemas e exemplos versionados.
+ */
 const schemas = require('./schemas');
 const parametros = require('./examples/parametros2026.json');
 const simulacao = require('./examples/simulacao2026.json');

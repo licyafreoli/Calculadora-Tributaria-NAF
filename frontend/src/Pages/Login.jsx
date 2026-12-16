@@ -1,3 +1,8 @@
+/**
+ * Página de login (e-mail e senha).
+ * Autentica em POST /auth/login, guarda token/usuário e entra
+ * no painel; trata sessão expirada vinda da API.
+ */
 import { useState, useEffect } from "react";
 import { useNavigate, Link, useSearchParams } from "react-router-dom";
 import api from "../services/api";

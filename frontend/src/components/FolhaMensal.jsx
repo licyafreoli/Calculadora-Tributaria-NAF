@@ -1,3 +1,7 @@
+/**
+ * Campo da folha/pró-labore mensal do cenário PJ (Fator R).
+ * Props: value, onChange, obrigatoria e disabled.
+ */
 export default function FolhaMensal({ value, onChange, obrigatoria, disabled }) {
   return (
     <div className="space-y-2">

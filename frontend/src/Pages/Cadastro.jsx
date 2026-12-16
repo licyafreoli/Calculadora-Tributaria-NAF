@@ -1,3 +1,8 @@
+/**
+ * Página de cadastro de conta (nome, e-mail e senha).
+ * Valida confirmação de senha, chama POST /auth/register e
+ * direciona para o login em caso de sucesso.
+ */
 import { useState, useEffect } from "react";
 import { useNavigate, Link } from "react-router-dom";
 import api from "../services/api";

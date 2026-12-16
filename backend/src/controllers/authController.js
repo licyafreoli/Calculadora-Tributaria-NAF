@@ -1,3 +1,8 @@
+/**
+ * Controller de autenticação: cadastro, login e perfil do usuário.
+ * Delega as regras ao authService e traduz AuthError para HTTP
+ * (400 campos/duplicidade, 401 credenciais, 500 falha interna).
+ */
 const authService = require('../services/authService');
 
 const errorStatus = {

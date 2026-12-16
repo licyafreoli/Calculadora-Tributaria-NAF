@@ -1,3 +1,8 @@
+/**
+ * Hook dos parâmetros tributários do ano selecionado.
+ * Busca GET /api/parametros com cancelamento e expõe ano, dados,
+ * erro, carregando, indisponivel e recarregar.
+ */
 import { useEffect, useState } from 'react';
 import { buscarParametros } from '../services/parametros';
 

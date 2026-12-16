@@ -1,3 +1,8 @@
+/**
+ * Controller legado de cálculo (/calculos, autenticado).
+ * POST cria e salva a simulação via simulacaoService; GET /historico
+ * lista os cálculos do usuário. Novos clientes usam /api/simulacoes.
+ */
 const prisma = require('../config/prisma');
 const { simular } = require('../services/simulacaoService');
 const { ConsultaError } = require('../services/parametroService');

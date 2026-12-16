@@ -1,3 +1,8 @@
+/**
+ * Página institucional: sobre a calculadora e o NAF/Unichristus.
+ * Traz contatos oficiais, fontes e o aviso de que os valores
+ * são estimativas.
+ */
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import Navbar from "../components/Navbar";

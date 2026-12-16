@@ -1,3 +1,8 @@
+/**
+ * Consulta e validação dos parâmetros tributários por ano.
+ * Valida o ano (4 dígitos) e a integridade das faixas/alíquotas
+ * antes de entregar ao cálculo. Erros via ConsultaError.
+ */
 const prisma = require('../config/prisma');
 
 class ConsultaError extends Error {

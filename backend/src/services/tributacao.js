@@ -1,3 +1,8 @@
+/**
+ * Núcleo de cálculo PF/PJ usado pela simulação legada e testes.
+ * Calcula tributos, memória PF e os pontos de equilíbrio entre
+ * os regimes a partir dos parâmetros do ano.
+ */
 // Fórmulas recebem o catálogo e os parâmetros do ano consultado no banco.
 function memoriaPF(renda, custos, parametros) {
   const pf = parametros.pf;

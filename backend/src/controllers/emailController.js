@@ -1,3 +1,8 @@
+/**
+ * Controller de e-mail: comparativo da simulação e contato com o NAF.
+ * Validações e envio ficam no emailService; aqui só o HTTP
+ * (200 enviado, 202 modo simulado sem SMTP, erros padronizados).
+ */
 const historico = require('../services/historicoService');
 const emailService = require('../services/emailService');
 

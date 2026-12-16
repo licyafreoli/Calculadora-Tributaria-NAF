@@ -1,3 +1,8 @@
+/**
+ * Cálculo tributário completo PF x PJ (memória versão 2).
+ * Inclui INSS, IRPF com redutor, Simples Nacional, CBS/IBS e o
+ * gráfico de ponto de equilíbrio. Exporta calcularCompleto e afins.
+ */
 const { memoriaPF } = require('./tributacao');
 
 const centavos = n => Math.round((n + Number.EPSILON) * 100) / 100;

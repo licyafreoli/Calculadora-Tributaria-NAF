@@ -1,3 +1,8 @@
+/**
+ * Hook do catálogo de profissões (GET /api/profissoes).
+ * Parâmetro somenteComparativo filtra quem permite comparativo.
+ * Expõe lista, seleção atual, erro/carregando e recarregar.
+ */
 import { useEffect, useState } from 'react';
 import api from '../services/api';
 

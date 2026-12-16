@@ -1,3 +1,8 @@
+/**
+ * Controller de parâmetros tributários: GET /api/parametros?ano=AAAA.
+ * Delega ao parametroService e mapeia ConsultaError para
+ * 400 (ano inválido), 404 (ano sem parâmetros) ou 503.
+ */
 const { consultar, ConsultaError } = require('../services/parametroService');
 const statusPorCodigo = { ANO_INVALIDO: 400, NAO_ENCONTRADO: 404, DADOS_INVALIDOS: 503, INDISPONIVEL: 503 };
 

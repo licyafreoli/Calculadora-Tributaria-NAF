@@ -1,3 +1,7 @@
+/**
+ * Conteúdo do FAQ agrupado por assunto, com fontes oficiais.
+ * Exporta gruposFaq (página completa) e resumoFaq (landing).
+ */
 // Conteúdo compartilhado pela página pública /faq e pelo resumo na página inicial.
 export const gruposFaq = [
   {
