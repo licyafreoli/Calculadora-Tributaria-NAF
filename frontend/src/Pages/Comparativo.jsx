@@ -1,3 +1,8 @@
+/**
+ * Página do comparativo PF x PJ: onde você paga menos impostos.
+ * Envia a simulação completa à API e mostra vencedor, economia,
+ * gráfico de ponto de equilíbrio, PDF e envio por e-mail.
+ */
 import CondicoesSimulacao from '../components/CondicoesSimulacao';
 import MemoriaCompleta from '../components/MemoriaCompleta';
 import { useState, useEffect } from "react";

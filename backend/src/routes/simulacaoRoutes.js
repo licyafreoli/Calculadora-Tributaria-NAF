@@ -1,3 +1,7 @@
+/**
+ * Rotas das simulações montadas em /api/simulacoes (autenticadas).
+ * POST/GET /, GET/DELETE /:id e POST /:id/email (comparativo).
+ */
 const express = require('express');
 const authMiddleware = require('../middlewares/authMiddleware');
 const controller = require('../controllers/simulacaoController');

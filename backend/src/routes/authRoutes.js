@@ -1,3 +1,7 @@
+/**
+ * Rotas de autenticação montadas em /auth.
+ * POST /register e POST /login são públicas; GET /me exige JWT.
+ */
 const express = require('express');
 const authController = require('../controllers/authController');
 const authMiddleware = require('../middlewares/authMiddleware');

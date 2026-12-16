@@ -1,3 +1,8 @@
+/**
+ * Página inicial pública da Calculadora Tributária NAF.
+ * Apresenta a ferramenta, dúvidas frequentes e chamadas para
+ * cadastro/login.
+ */
 import { Link, useNavigate } from "react-router-dom";
 import Footer from "../components/Footer";
 import Navbar from "../components/Navbar";

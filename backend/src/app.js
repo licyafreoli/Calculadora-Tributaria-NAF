@@ -1,3 +1,9 @@
+/**
+ * Aplicação Express da Calculadora Tributária NAF.
+ * Registra CORS, parser JSON e todas as rotas (health, profissões,
+ * parâmetros, simulações, contato, autenticação e cálculos legados),
+ * além dos tratadores de rota inexistente e de erros. Exporta `app`.
+ */
 const express = require('express');
 const cors = require('cors');
 const authRoutes = require('./routes/authRoutes');

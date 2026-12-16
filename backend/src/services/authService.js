@@ -1,3 +1,8 @@
+/**
+ * Regras de autenticação: cadastro, login e perfil.
+ * Valida campos obrigatórios e e-mail único, guarda a senha com
+ * bcrypt e emite JWT de 1 dia. Erros via AuthError com código.
+ */
 const prisma = require('../config/prisma');
 const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');

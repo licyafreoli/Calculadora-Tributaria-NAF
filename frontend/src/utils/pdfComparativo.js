@@ -1,3 +1,8 @@
+/**
+ * Geração do PDF comparativo PF x PJ no navegador (jsPDF).
+ * Monta o documento com cabeçalho NAF/Unichristus, resultado,
+ * memória de cálculo e aviso de estimativas.
+ */
 import { jsPDF } from 'jspdf';
 import { percentual } from './memoriaCalculo.js';
 

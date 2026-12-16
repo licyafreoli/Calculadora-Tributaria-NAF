@@ -1,3 +1,8 @@
+/**
+ * Memória tributária completa da simulação (versão 2).
+ * Props: memoria. Detalha tributos PF, PJ/titular, CBS/IBS
+ * e as hipóteses adotadas; versões antigas não renderizam.
+ */
 import { moeda, percentual } from '../utils/memoriaCalculo';
 
 export default function MemoriaCompleta({ memoria }) {

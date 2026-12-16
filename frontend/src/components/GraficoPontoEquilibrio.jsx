@@ -1,3 +1,7 @@
+/**
+ * Gráfico do ponto de equilíbrio PF x PJ (SVG acessível).
+ * Props: dados (série calculada no servidor) e nomeProfissao.
+ */
 import { useEffect, useId, useRef, useState } from "react";
 
 const moeda = valor => valor.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });

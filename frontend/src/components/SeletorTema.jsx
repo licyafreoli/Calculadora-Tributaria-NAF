@@ -1,3 +1,7 @@
+/**
+ * Botão de alternância entre tema claro e escuro.
+ * Persiste a preferência e aplica a classe no documento.
+ */
 import { useState } from 'react'
 
 export default function SeletorTema() {

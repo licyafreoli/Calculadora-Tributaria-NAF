@@ -1,3 +1,8 @@
+/**
+ * Campo do ano de referência da simulação.
+ * Props: consulta (estado do hook useParametros) e disabled.
+ * Mostra carregamento/erro dos parâmetros via EstadoConsulta.
+ */
 import EstadoConsulta from './EstadoConsulta';
 
 export default function AnoTributario({ consulta, disabled = false }) {

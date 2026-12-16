@@ -1,3 +1,7 @@
+/**
+ * Rodapé institucional exibido nas páginas públicas.
+ * Links de navegação, contato do NAF e créditos do projeto.
+ */
 import React from "react";
 import { Link } from "react-router-dom";
 

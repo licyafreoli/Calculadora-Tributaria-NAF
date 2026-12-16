@@ -1,3 +1,8 @@
+/**
+ * Painel tributário da área logada.
+ * Resume os atalhos para cálculos/comparativo/histórico e explica
+ * como os cálculos são feitos.
+ */
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import Navbar from "../components/Navbar";

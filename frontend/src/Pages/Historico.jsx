@@ -1,3 +1,8 @@
+/**
+ * Página das simulações salvas do usuário logado.
+ * Lista com filtros, abre o detalhe, exclui registros e exporta
+ * o histórico em CSV.
+ */
 import { useState, useEffect } from "react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";

@@ -1,3 +1,8 @@
+/**
+ * Controller do catálogo de profissões: GET /api/profissoes.
+ * Retorna as profissões ativas (com flag de Fator R) via
+ * profissaoService; falha de banco vira 503 padronizado.
+ */
 const profissaoService = require('../services/profissaoService');
 
 async function listar(req, res) {

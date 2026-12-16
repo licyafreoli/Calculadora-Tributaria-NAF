@@ -1,3 +1,8 @@
+/**
+ * Cliente HTTP (axios) da API com base em VITE_API_URL.
+ * Anexa o JWT salvo nas rotas privadas e, em 401 da sessão
+ * atual, limpa o login e volta para /login?session=expired.
+ */
 import axios from 'axios';
 
 const api = axios.create({

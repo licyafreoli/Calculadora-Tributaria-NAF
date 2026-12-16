@@ -1,3 +1,8 @@
+/**
+ * Controller das simulações autenticadas (/api/simulacoes).
+ * Criar (201 + Location), listar com filtros/paginação (X-Total-Count),
+ * consultar e excluir (204), sempre restrito à conta do token.
+ */
 const historico = require('../services/historicoService');
 const simulacoes = require('../services/simulacaoService');
 const { ConsultaError } = require('../services/parametroService');

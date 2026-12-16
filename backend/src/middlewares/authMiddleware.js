@@ -1,3 +1,8 @@
+/**
+ * Middleware de autenticação JWT (Authorization: Bearer <token>).
+ * Valida formato, assinatura e existência da conta; injeta
+ * req.userId. Responde 401 sem token válido e 503 sem banco.
+ */
 const jwt = require('jsonwebtoken');
 const prisma = require('../config/prisma');
 

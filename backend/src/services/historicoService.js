@@ -1,3 +1,8 @@
+/**
+ * Histórico de simulações da conta autenticada.
+ * Lista com filtros e paginação, consulta e exclui por id (UUID),
+ * sempre restrito ao dono; entradas inválidas geram HistoricoError.
+ */
 const prisma = require('../config/prisma');
 
 class HistoricoError extends Error {

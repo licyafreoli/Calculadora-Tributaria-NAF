@@ -1,3 +1,8 @@
+/**
+ * Condições do cenário PJ: pró-labore e obrigações acessórias.
+ * Props: proLabore/setProLabore, cumpreObrigacoes/setCumpreObrigacoes
+ * e disabled. Explica as hipóteses de CBS/IBS adotadas.
+ */
 export default function CondicoesSimulacao({ proLabore, setProLabore, cumpreObrigacoes, setCumpreObrigacoes, disabled }) {
   return <div className="space-y-3 text-sm text-naf-ink">
     <label className="block">Pró-labore do titular (R$)

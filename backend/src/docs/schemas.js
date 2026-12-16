@@ -1,3 +1,8 @@
+/**
+ * Schemas reutilizáveis da documentação OpenAPI/Swagger.
+ * Define os formatos de entrada/saída (usuário, profissão,
+ * parâmetros, simulação, memória de cálculo e erro padronizado).
+ */
 const ref = nome => ({ $ref: `#/components/schemas/${nome}` });
 const objeto = (properties, required = []) => ({ type: 'object', properties, ...(required.length ? { required } : {}) });
 const lista = items => ({ type: 'array', items });

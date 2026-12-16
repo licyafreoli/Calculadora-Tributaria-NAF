@@ -1,3 +1,8 @@
+/**
+ * Rotas da documentação da API.
+ * GET /openapi.json entrega a especificação e /docs serve o
+ * Swagger UI apontando para ela.
+ */
 const express = require('express');
 const swaggerUi = require('swagger-ui-express');
 const documento = require('../docs/openapi');

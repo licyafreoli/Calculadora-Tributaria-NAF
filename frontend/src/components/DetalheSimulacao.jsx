@@ -1,3 +1,8 @@
+/**
+ * Detalhe de uma simulação salva do histórico.
+ * Props: id, profissoes, onFechar e onExcluir. Busca o registro,
+ * mostra memória completa e permite excluir/enviar por e-mail.
+ */
 import MemoriaCompleta from './MemoriaCompleta';
 import { useEffect, useState } from 'react';
 import api from '../services/api';

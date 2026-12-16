@@ -1,3 +1,8 @@
+/**
+ * Estado de uma consulta assíncrona (carregando ou erro).
+ * Props: carregando, erro, recarregar e assunto. Sem erro,
+ * não renderiza nada; com erro, oferece tentar novamente.
+ */
 export default function EstadoConsulta({ carregando, erro, recarregar, assunto }) {
   if (carregando) return <p role="status" className="text-sm text-naf-ink">Carregando {assunto}...</p>;
   if (!erro) return null;
