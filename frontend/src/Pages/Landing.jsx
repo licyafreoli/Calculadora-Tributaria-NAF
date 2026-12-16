@@ -7,6 +7,7 @@ import { Link, useNavigate } from "react-router-dom";
 import Footer from "../components/Footer";
 import Navbar from "../components/Navbar";
 import ListaFaq from "../components/ListaFaq";
+import DesafioTributario from "../components/DesafioTributario";
 import { resumoFaq } from "../data/faq";
 
 export default function Landing() {
@@ -41,6 +42,8 @@ export default function Landing() {
             </div>
           </div>
         </section>
+
+        <DesafioTributario />
 
         {/* FAQ */}
         <section id="faq-section" className="w-full py-20 px-6 bg-naf-page">
